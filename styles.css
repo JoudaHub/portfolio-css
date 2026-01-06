@@ -1,0 +1,55 @@
+
+/* Change the font to roboto. */
+
+body {
+  font-family: 'Roboto';
+  background-color: #9F489F;
+}
+
+/* Supprime les puces et marges du ul */
+nav ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: inline; /*  display navbar to  inline */
+}
+
+/* Style des liens */
+nav ul li a {
+  text-decoration: none;
+  color: #131213;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 10px 15px;  /* espace autour du texte */
+}
+
+  nav ul li a:hover {
+  color: rgb(255, 255, 255);
+  background-color: #5c2fec; /* effett au survol */
+  font-size: 30px;
+  border-radius: 50px;
+}
+.s-class{
+  background-color: #DBAEDB;
+  border: 1px solid #9F489F;
+  border-radius: 8px;
+}
+
+/* Style des liens */
+.s-class h2 {
+  background-color: #97A1D5;
+  border: 1px solid #131213;
+  font-size: 30px;
+  color: aliceblue;
+}
+
+
+
+/* Style des liens */
+.f-class a {
+  text-decoration: none;
+  color: #131213;
+  font-size: 30px;
+  font-weight: bold;
+  padding: 10px 15px;  
+}

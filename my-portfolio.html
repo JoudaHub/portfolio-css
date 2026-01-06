@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title> Jouda's Portfolio</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+      <!-- My header content is here -->
+<header> 
+ <nav>
+    <ul> 
+        <li> <a href="#home"> Home</a></li> <br>
+        <li> <a href="#about"> About</a></li> <br>
+        <li> <a href="#work"> Work</a></li> <br>
+        <li> <a href="#resume"> Resume</a></li> <br>
+        <li><a href="#contact"> Contact</a></li>
+
+    </ul>
+ </nav>
+</header>
+
+      <!--  body/section content is here -->
+
+
+<main>
+
+  <!-- ABOUT SECTION -->
+  <section class="s-class" id="about">
+    <h2> About Me</h2>
+    <p>Hello! My name is Jouda, a web developer passionate about creating responsive websites and interactive applications.</p>
+    <ul>
+      <li>HTML & CSS</li>
+      <li>JavaScript & React</li>
+      <li>UI/UX Design</li>
+      <li>Python & Django</li>
+    </ul>
+  </section>
+
+  <!-- WORK SECTION -->
+  <section class="s-class" id="work">
+    <h2> My Work</h2>
+    <p>Here are some of my projects:</p>
+    <table>
+      <tr>
+        <th style="color: rgb(91, 14, 235); font-size: 30px;">Project</th>
+        <th style="color: rgb(91, 14, 235); font-size:30px ;">Description </th>
+        <th style="color: rgb(91, 14, 235); font-size: 30px;">Link</th>
+      </tr>
+      <tr>
+        <td>Portfolio Website</td>
+        <td>   A personal website where I show my skills and projects</td>
+        <td><a href="indexme.html">  View</a></td>
+      </tr>
+      <tr>
+        <td>Todo App</td>
+        <td>   A simple task management app built with JavaScript</td>
+        <td><a href="#" target="_blank">  View</a></td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- RESUME SECTION -->
+  <section class="s-class" id="resume">
+    <h2> Resume</h2>
+    <p>You can download my resume <a href="mycv_resume.pdf" download>here</a></p>
+  </section>
+
+  <!-- CONTACT ME SECTION -->
+  <section class="s-class" id="contact">
+    <h2> Contact Me</h2>
+    <form action="" method="post">
+      <label for="name">Name:</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="message">Message:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+</main>
+
+<section id="VideoSection" style="text-align: right; margin: 20px;">
+  <p style="font-size: 20px; color: brown;"> Watch this video to learn how to create a perfect CV.</p>
+  <a href="https://youtube.com/shorts/8gtM72q8WUo?si=seghyV52hBT0zJO9" target="_blank" style=" font-size: 20px;">Click here</a>
+  
+  <img src="https://cdn-images.zety.com/images/zety/landings/examples/uk/zety-cv-example@3x.jpg" 
+     alt="A good CV exemple" 
+     width="400" 
+     height="300">
+</section>
+
+  <!-- Footer content is here -->
+
+<footer>
+    <p> &copy; 2025 JOUDA . All rights reserved.</p>
+    <p class="f-class">
+    <a href="#Home">Home</a> | 
+    <a href="#About">About</a> | 
+    <a href="#Work">Work</a> | 
+    <a href="#Resume">Resume</a> | 
+    <a href="#Contact">Contact</a>
+    </p>
+</footer>
+
+</body>
+</html>
